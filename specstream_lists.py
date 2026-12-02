@@ -51,6 +51,8 @@ def _call(path: str, params: dict | None = None, key: str | None = None, body: d
             message = (detail.get("error") or {}).get("message") if isinstance(detail.get("error"), dict) else detail.get("error")
         except ValueError:
             message = None
+        finally:
+            error.close()
         if error.code == 429:
             wait = error.headers.get("Retry-After") or "a few minutes"
             message = f"too many free calls from this address; try again in {wait} seconds" if str(wait).isdigit() else "too many free calls from this address; try again later"
