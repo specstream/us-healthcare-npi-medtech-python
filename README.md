@@ -27,8 +27,9 @@ python recipes/fda_clearances.py
 FDA device clearances and approvals: 11,085 rows, FDA 510(k) and PMA decisions dated December 2, 2024 to November 22, 2026
 https://specstream.ai/data/fda-clearances
 
-Decision date  Number   Pathway  Device name                               Applicant                          Panel
-2026-11-22     K263868  510(k)   Heel Incision Safety Lancet (SteriHeel,   SteriLance Medical (Suzhou), Inc.  General, Plastic Surgery
+Decision date  Number        Pathway  Device name                               Applicant                          Panel                     Applicant state
+2026-11-22     K263868       510(k)   Heel Incision Safety Lancet (SteriHeel,   SteriLance Medical (Suzhou), Inc.  General, Plastic Surgery
+...
 ```
 
 Without a key, each prints the 10 newest rows. Narrow any dataset by state, specialty, ownership, rating, review panel or year:
